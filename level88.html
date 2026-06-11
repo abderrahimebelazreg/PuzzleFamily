@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 8</title>
+</head>
+<style>
+    body {
+        background-color: #f0f0f0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px;
+    }
+    h1 {
+        color: #333;
+    }
+    p {
+        color: #555;
+        font-size: 24px;
+    }
+    input {
+        padding: 10px;
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #333;
+    }
+</style>
+<body>
+    <h1>المستوى 8</h1>
+    <h3>ماهو اسم الوايفاي الخاص ببيتنا ؟</h3>
+    <p>الإجابة بالانجليزية</p>
+    <input type="text" id="answer" placeholder="اكتب إجابتك هنا">
+    <button onclick="checkAnswer()">تحقق</button>
+    <div id="result"></div>
+</body>
+<script>
+    function checkAnswer() {
+        var userAnswer = document.getElementById("answer").value;
+        var correctAnswer = "fh_b08c88";
+        if (userAnswer === correctAnswer || userAnswer === "fh_b08c88_5") {
+            document.getElementById("result").textContent = "إجابة صحيحة!";
+            setTimeout(function() {
+                window.location.href = "final.html";
+            }, 2000);
+        }
+        else {
+            document.getElementById("result").textContent = "إجابة خاطئة، حاول مرة أخرى!";
+        }
+    }
+</script>
+</html>

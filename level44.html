@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 4</title>
+</head>
+<style>
+    body {
+        background-color: #f0f0f0;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 50px;
+    }
+    h1 {
+        color: #333;
+    }
+    p {
+        color: #555;
+        font-size: 24px;
+    }
+    input {
+        padding: 10px;
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    button {
+        padding: 10px 20px;
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 18px;
+        margin-top: 20px;
+    }
+    #result {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #333;
+    }
+</style>
+<body>
+    <h1>المستوى 4</h1>
+    <p>ما هي الأكلة المفضلة لدي عبدالرحيم ؟</p>
+    <input type="text" id="answer" placeholder="اكتب إجابتك هنا">
+    <button onclick="checkAnswer()">تحقق</button>
+    <div id="result"></div>
+</body>
+<script>
+    function checkAnswer() {
+        var userAnswer = document.getElementById("answer").value;
+        var correctAnswer = "CORN";
+        if (userAnswer === "ذرة") {
+            document.getElementById("result").textContent = "ترجمها للغة الإنجليزية";
+            setTimeout(function() {
+                document.getElementById("result").textContent = "";
+            }, 2000);
+            return;
+        }
+        else if(userAnswer.toUpperCase() === correctAnswer) {
+            document.getElementById("result").textContent = "إجابة صحيحة!";
+            setTimeout(function() {
+                window.location.href = "leve5l.html";
+            }, 2000);
+        }
+        else {
+            document.getElementById("result").textContent = "إجابة خاطئة، حاول مرة أخرى!";
+        }
+    }
+</script>
+</html>
+
+</html>
